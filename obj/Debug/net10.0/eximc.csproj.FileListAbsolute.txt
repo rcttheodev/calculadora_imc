@@ -1,0 +1,15 @@
+C:\Users\acces\OneDrive\VS\eximc\eximc\obj\Debug\net10.0\eximc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\acces\OneDrive\VS\eximc\eximc\obj\Debug\net10.0\eximc.AssemblyInfoInputs.cache
+C:\Users\acces\OneDrive\VS\eximc\eximc\obj\Debug\net10.0\eximc.AssemblyInfo.cs
+C:\Users\acces\OneDrive\VS\eximc\eximc\obj\Debug\net10.0\eximc.csproj.CoreCompileInputs.cache
+C:\Users\acces\OneDrive\VS\eximc\eximc\bin\Debug\net10.0\eximc.exe
+C:\Users\acces\OneDrive\VS\eximc\eximc\bin\Debug\net10.0\eximc.deps.json
+C:\Users\acces\OneDrive\VS\eximc\eximc\bin\Debug\net10.0\eximc.runtimeconfig.json
+C:\Users\acces\OneDrive\VS\eximc\eximc\bin\Debug\net10.0\eximc.dll
+C:\Users\acces\OneDrive\VS\eximc\eximc\bin\Debug\net10.0\eximc.pdb
+C:\Users\acces\OneDrive\VS\eximc\eximc\obj\Debug\net10.0\eximc.dll
+C:\Users\acces\OneDrive\VS\eximc\eximc\obj\Debug\net10.0\refint\eximc.dll
+C:\Users\acces\OneDrive\VS\eximc\eximc\obj\Debug\net10.0\eximc.pdb
+C:\Users\acces\OneDrive\VS\eximc\eximc\obj\Debug\net10.0\eximc.genruntimeconfig.cache
+C:\Users\acces\OneDrive\VS\eximc\eximc\obj\Debug\net10.0\ref\eximc.dll
+C:\Users\acces\OneDrive\VS\eximc\eximc\obj\Debug\net10.0\eximc.sourcelink.json
