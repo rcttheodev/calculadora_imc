@@ -4,7 +4,7 @@ class Program
     static void Main()
     {
         Console.WriteLine("=== SEJA BEM VINDO A CALCULADORA DE IMC ===");
-        Console.WriteLine("*** COM ELA VOCÊ VAI SABER SE TÁ SECO IGUAL UMA CANA SECA OU ENTÃO GORDO FEITO UM HIPOPÓTAMO ***");
+        Console.WriteLine("*** COM ELA VOCÊ VAI SABER SE TÁ SECO IGUAL UMA CANA SECA OU ENTÃO GORDO FEITO UM HIPOPÓTAMO ***\n");
 
         double peso;
         Console.Write("Digite o seu peso em kg (ex: 70.5): ");
@@ -15,7 +15,7 @@ class Program
         }
 
         double altura;
-        Console.Write("Digite a sua altura em metros (ex: 1.75): ");
+        Console.Write("\nDigite a sua altura em metros (ex: 1.75): ");
         while (!double.TryParse(Console.ReadLine(), out altura) || altura < 0.5 || altura > 2.5)
         {
             Console.WriteLine("Altura inválida! Digite um valor entre 0.5m e 2.5m.");
@@ -25,28 +25,18 @@ class Program
         double imc = peso / (altura * altura);
 
         Console.WriteLine();
-        Console.WriteLine($"Seu IMC é: {imc:F2}");
+        Console.WriteLine($"\nSeu IMC é: {imc:F2}");
 
-        switch (imc)
+        var mensagem = imc switch
         {
-            case < 18.5:
-                Console.WriteLine("=== VOCÊ TÁ SECO IGUAL UMA CANA SECA ===");
-                break;
-            case < 25:
-                Console.WriteLine("=== AI SIM EIN! SEU IMC TÁ LEGAL, BOA ===");
-                break;
-            case < 30:
-                Console.WriteLine("=== III, VOCÊ JÁ TÁ COMEÇANDO A FICAR COM BUCHO ===");
-                break;
-            case < 35:
-                Console.WriteLine("=== VOCÊ JÁ TÁ COM BARRIGA DE CERVEJA ===");
-                break;
-            case < 40:
-                Console.WriteLine("=== VOCÊ JÁ TÁ COM 2 QUEIXOS ===");
-                break;
-            default:
-                Console.WriteLine("=== VOCÊ ESTÁ GORDO FEITO UM HIPOPÓTAMO ===");
-                break;
-        }
+            < 18.5 => "=== VOCÊ TÁ SECO IGUAL UMA CANA SECA ===",
+            < 25 => "=== AI SIM EIN! SEU IMC TÁ LEGAL, BOA ===",
+            < 30 => "=== III, VOCÊ JÁ TÁ COMEÇANDO A FICAR COM BUCHO ===",
+            < 35 => "=== VOCÊ JÁ TÁ COM BARRIGA DE CERVEJA ===",
+            < 40 => "=== VOCÊ JÁ TÁ COM 2 QUEIXOS ===",
+            _ => "=== VOCÊ ESTÁ GORDO FEITO UM HIPOPÓTAMO ==="
+        };
+
+        Console.WriteLine(mensagem);
     }
 }

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("eximc")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c407dade5e112bab38e88c832361126619b023dc")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3570a0fe4612e37722fd8cbdf96369a0ebf62084")]
 [assembly: System.Reflection.AssemblyProductAttribute("eximc")]
 [assembly: System.Reflection.AssemblyTitleAttribute("eximc")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
